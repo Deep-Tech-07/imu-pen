@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+output.txt
+
+# Model checkpoints (keep only latest)
+models/dtw/dtw_templates_20*.pkl
+models/lstm/lstm_model_20*/
+
+# Reports (optional - uncomment if you don't want to track)
+# reports/

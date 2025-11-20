@@ -1,0 +1,11 @@
+{
+  "timestamp": "20251029_203419",
+  "training_time": 19.36525869369507,
+  "model_directory": "lstm_model_20251029_203419",
+  "created": "2025-10-29T20:34:19.517237",
+  "final_training_accuracy": 0.30869564414024353,
+  "final_training_loss": 2.1102285385131836,
+  "epochs_completed": 50,
+  "final_validation_accuracy": 0.3103448152542114,
+  "final_validation_loss": 2.1039299964904785
+}
